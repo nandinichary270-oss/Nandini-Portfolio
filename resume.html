@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Resume | Nandini</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <a href="index.html" class="logo">N<span>.</span></a>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="resume.html" class="active">Resume</a>
+        <a href="biodata.html">Bio-data</a>
+    </nav>
+
+    <button class="nav-btn" onclick="window.print()">Print Resume</button>
+</header>
+
+<main class="inner-page">
+
+    <div class="page-heading">
+        <p class="eyebrow">MY PROFESSIONAL PROFILE</p>
+        <h1>My <span>Resume.</span></h1>
+        <p>Education, technical skills, projects and achievements.</p>
+    </div>
+
+    <section class="resume-header">
+        <div>
+            <h2>Nandini Chary</h2>
+            <p>BE – Computer Science and Engineering</p>
+        </div>
+
+        <div class="contact-details">
+            <p>Karnataka, India</p>
+            <p>nandinichary270@gmail.com</p>
+            <p>7204461614</p>
+        </div>
+    </section>
+
+    <div class="resume-grid">
+
+        <div class="resume-main">
+
+            <section class="resume-block">
+                <h3>01 / CAREER OBJECTIVE</h3>
+                <p>
+                    To continuously improve my technical knowledge,
+                    develop problem-solving skills and gain practical
+                    experience in the field of Computer Science.
+                    I am interested in exploring new technologies
+                    and building useful applications.
+                </p>
+            </section>
+
+            <section class="resume-block">
+                <h3>02 / EDUCATION</h3>
+
+                <p class="date">2024 – 2028 (Expected)</p>
+
+                <h4>Bachelor of Engineering – CSE</h4>
+
+                <p>East Point College of Engineering and Technology</p>
+                <p>Currently pursuing 5th Semester.</p>
+            </section>
+
+            <section class="resume-block">
+                <h3>03 / PROJECTS</h3>
+
+                <h4>Smart Soil Health Monitoring System with Water Saving Alert</h4>
+                <p>
+                    An academic project that monitors soil moisture
+                    and provides alerts to support efficient water usage.
+                </p>
+                <p><b>Technologies:</b> Arduino UNO, Soil Moisture Sensor,
+                Relay, Mini Pump and LCD.</p>
+
+                <hr>
+
+                <h4>Campus Energy Consumption Optimization</h4>
+                <p>
+                    An academic project focused on exploring ways
+                    to optimize energy consumption on campus.
+                </p>
+
+                <hr>
+
+                <h4>CropWise AI – AI-Based Crop Recommendation System</h4>
+                <p>
+                    Smart India Hackathon 2026 team project concept
+                    focused on crop recommendations using agricultural
+                    information.
+                </p>
+                <p><b>Team:</b> Farm IQ</p>
+            </section>
+
+        </div>
+
+        <aside class="resume-sidebar">
+
+            <section class="resume-block">
+                <h3>04 / TECHNICAL SKILLS</h3>
+
+                <h4>Programming Languages</h4>
+                <div class="skill-tags">
+                    <span>C</span>
+                    <span>Python</span>
+                    <span>Java</span>
+                    <span>SQL</span>
+                </div>
+
+                <h4>Web Technologies</h4>
+                <div class="skill-tags">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                </div>
+
+                <h4>Databases</h4>
+                <div class="skill-tags">
+                    <span>MySQL</span>
+                    <span>MongoDB</span>
+                </div>
+
+                <h4>Tools</h4>
+                <div class="skill-tags">
+                    <span>VS Code</span>
+                    <span>Git</span>
+                    <span>GitHub</span>
+                    <span>Arduino</span>
+                    <span>Eclipse</span>
+                </div>
+            </section>
+
+            <section class="resume-block">
+                <h3>05 / COURSEWORK</h3>
+                <ul>
+                    <li>Data Structures and Algorithms</li>
+                    <li>DBMS</li>
+                    <li>Analysis and Design of Algorithms</li>
+                    <li>Artificial Intelligence and ML</li>
+                    <li>Operating Systems</li>
+                    <li>Software Engineering</li>
+                </ul>
+            </section>
+
+            <section class="resume-block">
+                <h3>06 / CERTIFICATIONS</h3>
+                <ul>
+                    <li>NPTEL – Analysis of Design Algorithm</li>
+                    <li>Udemy – Data Structure</li>
+                </ul>
+            </section>
+
+            <section class="resume-block">
+                <h3>07 / ACHIEVEMENT</h3>
+                <p>Smart India Hackathon 2026 – CropWise AI project.</p>
+            </section>
+
+        </aside>
+    </div>
+
+    <div class="social-link">
+        <b>LinkedIn Profile:</b>
+        <a href="https://www.linkedin.com/in/nandu-chary/"
+           target="_blank">Visit My LinkedIn →</a>
+    </div>
+
+</main>
+
+<footer>
+    <p>© <span id="year"></span> Nandini</p>
+    <p>My Resume</p>
+</footer>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
